@@ -1,0 +1,41 @@
+candidate_id,name,primary_skill,skill_score,location
+cand-001,Olivia Martin,Python,78,Springfield
+cand-002,Liam Johnson,SQL,64,Shelbyville
+cand-003,Emma Williams,Machine Learning,72,Metropolis
+cand-004,Noah Brown,React,50,Smallville
+cand-005,Ava Jones,DevOps,61,Gotham
+cand-006,William Garcia,JavaScript,55,Star City
+cand-007,Sophia Miller,Project Management,80,Central City
+cand-008,James Davis,SQL,70,Coast City
+cand-009,Isabella Rodriguez,Machine Learning,68,Ivy Town
+cand-010,Benjamin Martinez,Data Analysis,59,Riverdale
+cand-011,Charlotte Hernandez,Python,82,Springfield
+cand-012,Lucas Lopez,SQL,45,Shelbyville
+cand-013,Mia Gonzalez,Machine Learning,77,Metropolis
+cand-014,Mason Wilson,React,61,Smallville
+cand-015,Amelia Anderson,DevOps,49,Gotham
+cand-016,Ethan Thomas,JavaScript,66,Star City
+cand-017,Harper Taylor,Project Management,52,Central City
+cand-018,Alexander Moore,SQL,88,Coast City
+cand-019,Evelyn Jackson,Machine Learning,91,Ivy Town
+cand-020,Michael Martin,Data Analysis,73,Riverdale
+cand-021,Ella Lee,Python,40,Springfield
+cand-022,Daniel Perez,SQL,57,Shelbyville
+cand-023,Scarlett Thompson,Machine Learning,47,Metropolis
+cand-024,Logan White,React,69,Smallville
+cand-025,Victoria Harris,DevOps,84,Gotham
+cand-026,Owen Sanchez,JavaScript,60,Star City
+cand-027,Grace Clark,Project Management,65,Central City
+cand-028,Henry Ramirez,SQL,54,Coast City
+cand-029,Zoey Lewis,Machine Learning,63,Ivy Town
+cand-030,Jackson Robinson,Data Analysis,58,Riverdale
+cand-031,Lily Walker,Python,95,Springfield
+cand-032,Levi Young,SQL,38,Shelbyville
+cand-033,Hannah Allen,Machine Learning,81,Metropolis
+cand-034,Elijah King,React,73,Smallville
+cand-035,Nora Wright,DevOps,69,Gotham
+cand-036,Samuel Scott,JavaScript,42,Star City
+cand-037,Aria Torres,Project Management,74,Central City
+cand-038,David Nguyen,SQL,67,Coast City
+cand-039,Penelope Hill,Machine Learning,56,Ivy Town
+cand-040,Joseph Flores,Data Analysis,62,Riverdale

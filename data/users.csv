@@ -1,0 +1,31 @@
+user_id,name,role,location,signup_date
+user-001,Olivia Martin,buyer,Springfield,2025-11-05
+user-002,Liam Johnson,seller,Smallville,2024-09-21
+user-003,Emma Williams,seller,Springfield,2025-02-10
+user-004,Noah Brown,buyer,Gotham,2026-01-15
+user-005,Ava Jones,seller,Shelbyville,2025-06-30
+user-006,William Garcia,buyer,Star City,2024-12-10
+user-007,Sophia Miller,seller,Metropolis,2023-08-01
+user-008,James Davis,buyer,Coast City,2026-02-22
+user-009,Isabella Rodriguez,buyer,Ivy Town,2025-04-18
+user-010,Benjamin Martinez,seller,Gotham,2024-05-06
+user-011,Charlotte Hernandez,seller,Star City,2025-12-11
+user-012,Lucas Lopez,seller,Central City,2023-11-03
+user-013,Mia Gonzalez,seller,Coast City,2024-07-20
+user-014,Mason Wilson,seller,Riverdale,2025-03-11
+user-015,Amelia Anderson,buyer,Springfield,2026-03-01
+user-016,Ethan Thomas,seller,Gotham,2024-01-25
+user-017,Harper Taylor,seller,Shelbyville,2025-09-09
+user-018,Alexander Moore,seller,Metropolis,2024-04-14
+user-019,Evelyn Jackson,seller,Star City,2025-10-05
+user-020,Michael Martin,buyer,Riverdale,2025-08-23
+user-021,Ella Lee,buyer,Springfield,2025-01-12
+user-022,Daniel Perez,buyer,Shelbyville,2026-02-05
+user-023,Scarlett Thompson,buyer,Metropolis,2024-10-02
+user-024,Logan White,buyer,Smallville,2024-06-17
+user-025,Victoria Harris,buyer,Gotham,2023-09-29
+user-026,Owen Sanchez,buyer,Star City,2025-05-08
+user-027,Grace Clark,buyer,Central City,2025-07-14
+user-028,Henry Ramirez,buyer,Coast City,2024-02-28
+user-029,Zoey Lewis,buyer,Ivy Town,2026-04-10
+user-030,Jackson Robinson,buyer,Riverdale,2025-11-30

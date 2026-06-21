@@ -1,0 +1,16 @@
+listing_id,title,seller_id,category,price,location,posted_at,active
+list-001,Premium Cleaning,user-003,Home Services,120,Springfield,2026-03-10,True
+list-002,Garden Maintenance,user-005,Home Services,80,Shelbyville,2026-04-12,True
+list-003,Web Design Package,user-007,Design,800,Metropolis,2026-05-01,True
+list-004,Logo Design,user-007,Design,150,Metropolis,2026-06-01,True
+list-005,Kitchen Repair,user-002,Maintenance,200,Smallville,2026-02-20,False
+list-006,Photography Session,user-010,Creative,250,Gotham,2026-04-25,True
+list-007,SEO Audit,user-011,Marketing,300,Star City,2026-05-14,True
+list-008,Mobile App MVP,user-012,Software,12000,Central City,2026-01-15,True
+list-009,Data Pipeline,user-013,Data,7000,Coast City,2026-03-20,True
+list-010,Social Media Mgmt,user-014,Marketing,500,Riverdale,2026-04-02,True
+list-011,Tutoring (Math),user-015,Education,40,Springfield,2026-06-05,True
+list-012,Legal Consultation,user-016,Professional,250,Gotham,2026-05-20,True
+list-013,Accounting Package,user-017,Finance,950,Shelbyville,2026-02-28,False
+list-014,Landscaping,user-018,Home Services,600,Metropolis,2026-03-05,True
+list-015,UX Review,user-019,Design,400,Star City,2026-05-30,True

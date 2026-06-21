@@ -1,0 +1,11 @@
+job_id,title,company,skill,skill_threshold,salary,location,posted_at
+job-01,Data Analyst,Acme Corp,Python,60,85000,Springfield,2026-05-18
+job-02,Backend Engineer,NextGen LLC,SQL,65,120000,Shelbyville,2026-05-22
+job-03,ML Engineer,Alpha Analytics,Machine Learning,70,140000,Metropolis,2026-04-10
+job-04,Frontend Developer,BlueWave,React,55,105000,Smallville,2026-06-01
+job-05,DevOps Engineer,CloudWorks,DevOps,60,130000,Gotham,2026-06-05
+job-06,Full Stack Developer,Vertex Inc,JavaScript,58,98000,Star City,2026-03-28
+job-07,Product Manager,PlanRight,Project Management,50,115000,Central City,2026-02-15
+job-08,Data Engineer,DataGrid,SQL,62,125000,Coast City,2026-05-30
+job-09,Research Scientist,DeepLearn Labs,Machine Learning,75,155000,Ivy Town,2026-01-20
+job-10,BI Analyst,InsightWorks,Data Analysis,55,90000,Riverdale,2026-04-18
